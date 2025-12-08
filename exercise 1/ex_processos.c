@@ -52,7 +52,7 @@ int main(void) {
         waitpid(pid_n1, &status, 0);
         waitpid(pid_n2, &status, 0);
 
-        printf("\n[F1] N1 e N2 sao processos filhos de F1.\n");
+        printf("\n[F1] N1 (PID=%d) e N2 (PID=%d) sao processos filhos de F1.\n", pid_n1, pid_n2);
         printf("[F1] Meu PID = %d\n", getpid());
         printf("[F1] PID do meu pai (P1) = %d\n\n", getppid());
 
@@ -105,7 +105,7 @@ int main(void) {
             waitpid(pid_n3, &status, 0);
             waitpid(pid_n4, &status, 0);
 
-            printf("\n[F2] N3 e N4 sao processos filhos de F2.\n");
+            printf("\n[F2] N3 (PID=%d) e N4 (PID=%d) sao processos filhos de F2.\n", pid_n3, pid_n4);
             printf("[F2] Meu PID = %d\n", getpid());
             printf("[F2] PID do meu pai (P1) = %d\n\n", getppid());
 
